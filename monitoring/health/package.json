@@ -1,0 +1,40 @@
+{
+  "name": "health-check-aggregator",
+  "version": "1.0.0",
+  "description": "Health check aggregation service with cascading failure prediction",
+  "main": "src/index.ts",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "dev": "ts-node src/server.ts",
+    "test": "jest",
+    "lint": "eslint src/**/*.ts"
+  },
+  "keywords": [
+    "health",
+    "monitoring",
+    "microservices",
+    "cascading-failure"
+  ],
+  "author": "Blackbox AI",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "yaml": "^2.3.1",
+    "prom-client": "^14.2.0",
+    "node-cache": "^5.1.2"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.17",
+    "@types/jest": "^29.5.0",
+    "@types/node": "^18.15.11",
+    "@types/node-cache": "^4.2.1",
+    "jest": "^29.5.0",
+    "ts-jest": "^29.1.0",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.0.3",
+    "eslint": "^8.39.0",
+    "@typescript-eslint/parser": "^5.57.1",
+    "@typescript-eslint/eslint-plugin": "^5.57.1"
+  }
+}

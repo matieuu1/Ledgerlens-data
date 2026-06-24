@@ -1,0 +1,56 @@
+# Sample service dependencies for health check aggregation
+# Format: service: [list of dependencies]
+
+api-gateway:
+  - user-service
+  - product-service
+  - order-service
+
+user-service:
+  - database
+  - cache
+
+product-service:
+  - database
+  - cache
+  - search-service
+
+order-service:
+  - database
+  - payment-service
+  - inventory-service
+
+payment-service:
+  - database
+  - external-payment-api
+
+inventory-service:
+  - database
+  - warehouse-system
+
+search-service:
+  - database
+  - search-index
+
+notification-service:
+  - message-queue
+  - email-service
+
+# Infrastructure services
+database:
+  - []
+
+cache:
+  - []
+
+message-queue:
+  - []
+
+search-index:
+  - []
+
+warehouse-system:
+  - []
+
+external-payment-api:
+  - []
